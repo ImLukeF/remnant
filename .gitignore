@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+__pycache__/
+*.pyc
+data/
+*.edf
+*.wav
+*.rml
+*.h5
+models/
